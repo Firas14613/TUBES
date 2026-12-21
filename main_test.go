@@ -139,6 +139,28 @@ func TestUrutkanNamaSelectionDanBinarySearch(t *testing.T) {
 	}
 }
 
+func TestCariIndeksSkorEkstrim(t *testing.T) {
+	var kosong tabPemain
+	if idx := cariIndeksSkorMax(kosong, 0); idx != -1 {
+		t.Errorf("array kosong harus -1, dapat %d", idx)
+	}
+	if idx := cariIndeksSkorMin(kosong, 0); idx != -1 {
+		t.Errorf("array kosong harus -1, dapat %d", idx)
+	}
+
+	var daftar tabPemain
+	daftar[0] = Pemain{Username: "andi", SkorTertinggi: 80}
+	daftar[1] = Pemain{Username: "budi", SkorTertinggi: 130}
+	daftar[2] = Pemain{Username: "citra", SkorTertinggi: 40}
+
+	if idxMax := cariIndeksSkorMax(daftar, 3); idxMax != 1 {
+		t.Errorf("indeks skor max harus 1 (budi), dapat %d", idxMax)
+	}
+	if idxMin := cariIndeksSkorMin(daftar, 3); idxMin != 2 {
+		t.Errorf("indeks skor min harus 2 (citra), dapat %d", idxMin)
+	}
+}
+
 func TestCariPemainLinear(t *testing.T) {
 	var daftar tabPemain
 	daftar[0] = Pemain{Username: "andi_01"}

@@ -248,6 +248,40 @@ func urutkanNamaSelection(T *tabPemain, n int) {
 	}
 }
 
+// ===== NILAI EKSTRIM =====
+
+// cariIndeksSkorMax mencari indeks pemain dengan skor tertinggi (maksimum) di array T.
+func cariIndeksSkorMax(T tabPemain, n int) int {
+	var i, idxMax int
+	if n <= 0 {
+		return -1
+	}
+
+	idxMax = 0
+	for i = 1; i < n; i++ {
+		if T[i].SkorTertinggi > T[idxMax].SkorTertinggi {
+			idxMax = i
+		}
+	}
+	return idxMax
+}
+
+// cariIndeksSkorMin mencari indeks pemain dengan skor terendah (minimum) di array T.
+func cariIndeksSkorMin(T tabPemain, n int) int {
+	var i, idxMin int
+	if n <= 0 {
+		return -1
+	}
+
+	idxMin = 0
+	for i = 1; i < n; i++ {
+		if T[i].SkorTertinggi < T[idxMin].SkorTertinggi {
+			idxMin = i
+		}
+	}
+	return idxMin
+}
+
 // ===== SEARCHING =====
 
 // cariPemainLinear mencari semua pemain yang username-nya mengandung kata kunci (Sequential/Linear Search).
@@ -359,6 +393,12 @@ func tampilkanLeaderboard(T tabPemain, n int) {
 		return
 	}
 
+	// Cari nilai ekstrim sebelum array diurutkan.
+	idxMax := cariIndeksSkorMax(T, n)
+	idxMin := cariIndeksSkorMin(T, n)
+	pemainMax := T[idxMax]
+	pemainMin := T[idxMin]
+
 	// T diterima by value, jadi aman diurutkan tanpa mengubah array asli di main.
 	urutkanSkorInsertion(&T, n)
 
@@ -367,6 +407,9 @@ func tampilkanLeaderboard(T tabPemain, n int) {
 	for i = 0; i < n; i++ {
 		fmt.Printf("%-4d %-20s %-10d %-10d\n", i+1, T[i].Username, T[i].SkorTertinggi, T[i].TotalMain)
 	}
+	fmt.Println("------------------------------------------------")
+	fmt.Printf("Skor Tertinggi : %s (%d)\n", pemainMax.Username, pemainMax.SkorTertinggi)
+	fmt.Printf("Skor Terendah  : %s (%d)\n", pemainMin.Username, pemainMin.SkorTertinggi)
 }
 
 func tampilkanReview(T tabJawabanSalah, n int) {
