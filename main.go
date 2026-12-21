@@ -230,104 +230,6 @@ func urutkanSkorInsertion(T *tabPemain, n int) {
 	}
 }
 
-// urutkanNamaSelection mengurutkan pemain berdasarkan username A-Z (Selection Sort).
-func urutkanNamaSelection(T *tabPemain, n int) {
-	var i, j, idxMin int
-	var temp Pemain
-
-	for i = 0; i < n-1; i++ {
-		idxMin = i
-		for j = i + 1; j < n; j++ {
-			if strings.ToLower(T[j].Username) < strings.ToLower(T[idxMin].Username) {
-				idxMin = j
-			}
-		}
-		temp = T[i]
-		T[i] = T[idxMin]
-		T[idxMin] = temp
-	}
-}
-
-// ===== NILAI EKSTRIM =====
-
-// cariIndeksSkorMax mencari indeks pemain dengan skor tertinggi (maksimum) di array T.
-func cariIndeksSkorMax(T tabPemain, n int) int {
-	var i, idxMax int
-	if n <= 0 {
-		return -1
-	}
-
-	idxMax = 0
-	for i = 1; i < n; i++ {
-		if T[i].SkorTertinggi > T[idxMax].SkorTertinggi {
-			idxMax = i
-		}
-	}
-	return idxMax
-}
-
-// cariIndeksSkorMin mencari indeks pemain dengan skor terendah (minimum) di array T.
-func cariIndeksSkorMin(T tabPemain, n int) int {
-	var i, idxMin int
-	if n <= 0 {
-		return -1
-	}
-
-	idxMin = 0
-	for i = 1; i < n; i++ {
-		if T[i].SkorTertinggi < T[idxMin].SkorTertinggi {
-			idxMin = i
-		}
-	}
-	return idxMin
-}
-
-// ===== SEARCHING =====
-
-// cariPemainLinear mencari semua pemain yang username-nya mengandung kata kunci (Sequential/Linear Search).
-func cariPemainLinear(T tabPemain, n int, kata string) (tabPemain, int) {
-	var hasil tabPemain
-	var i, nHasil int
-
-	kata = strings.ToLower(strings.TrimSpace(kata))
-	if kata == "" {
-		return hasil, 0
-	}
-
-	for i = 0; i < n; i++ {
-		if strings.Contains(strings.ToLower(T[i].Username), kata) {
-			hasil[nHasil] = T[i]
-			nHasil++
-		}
-	}
-
-	return hasil, nHasil
-}
-
-// cariPemainBinary mencari username persis pada array yang sudah terurut A-Z (Binary Search).
-func cariPemainBinary(T tabPemain, n int, nama string) int {
-	var kiri, kanan, tengah int
-	target := strings.ToLower(strings.TrimSpace(nama))
-
-	kiri = 0
-	kanan = n - 1
-
-	for kiri <= kanan {
-		tengah = (kiri + kanan) / 2
-		namaTengah := strings.ToLower(T[tengah].Username)
-
-		if namaTengah == target {
-			return tengah
-		} else if namaTengah < target {
-			kiri = tengah + 1
-		} else {
-			kanan = tengah - 1
-		}
-	}
-
-	return -1
-}
-
 // ===== TAMPILAN =====
 
 func bacaBaris(reader *bufio.Reader, prompt string) string {
@@ -343,8 +245,7 @@ func tampilkanMenu() {
 	fmt.Println("------------------------------")
 	fmt.Println("1. Mulai Main")
 	fmt.Println("2. Leaderboard")
-	fmt.Println("3. Cari Pemain")
-	fmt.Println("4. Keluar")
+	fmt.Println("3. Keluar")
 	fmt.Println("==============================")
 }
 
@@ -409,12 +310,6 @@ func tampilkanLeaderboard(T tabPemain, n int) {
 		return
 	}
 
-	// Cari nilai ekstrim sebelum array diurutkan.
-	idxMax := cariIndeksSkorMax(aktif, nAktif)
-	idxMin := cariIndeksSkorMin(aktif, nAktif)
-	pemainMax := aktif[idxMax]
-	pemainMin := aktif[idxMin]
-
 	urutkanSkorInsertion(&aktif, nAktif)
 
 	fmt.Printf("%-4s %-20s %-10s %-10s\n", "NO", "USERNAME", "SKOR MAX", "TOTAL MAIN")
@@ -422,9 +317,6 @@ func tampilkanLeaderboard(T tabPemain, n int) {
 	for i = 0; i < nAktif; i++ {
 		fmt.Printf("%-4d %-20s %-10d %-10d\n", i+1, aktif[i].Username, aktif[i].SkorTertinggi, aktif[i].TotalMain)
 	}
-	fmt.Println("------------------------------------------------")
-	fmt.Printf("Skor Tertinggi : %s (%d)\n", pemainMax.Username, pemainMax.SkorTertinggi)
-	fmt.Printf("Skor Terendah  : %s (%d)\n", pemainMin.Username, pemainMin.SkorTertinggi)
 }
 
 func tampilkanReview(T tabJawabanSalah, n int) {
@@ -496,51 +388,6 @@ func mainkanGame(daftarSoal tabSoal, nSoal int, p *Pemain, reader *bufio.Reader)
 	}
 }
 
-func menuCariPemain(T tabPemain, n int, reader *bufio.Reader) {
-	var i int
-
-	if n == 0 {
-		fmt.Println("\nBelum ada data pemain untuk dicari.")
-		return
-	}
-
-	fmt.Println()
-	fmt.Println("==============================")
-	fmt.Println("         CARI PEMAIN          ")
-	fmt.Println("------------------------------")
-	fmt.Println("1. Sebagian nama (Linear Search)")
-	fmt.Println("2. Nama persis (Binary Search)")
-	fmt.Println("==============================")
-
-	mode := bacaBaris(reader, "Pilih metode [1/2]: ")
-	switch mode {
-	case "1":
-		kata := bacaBaris(reader, "Masukkan kata kunci username: ")
-		hasil, nHasil := cariPemainLinear(T, n, kata)
-		if nHasil == 0 {
-			fmt.Println("Pemain tidak ditemukan.")
-			return
-		}
-		fmt.Printf("\nDitemukan %d pemain:\n", nHasil)
-		for i = 0; i < nHasil; i++ {
-			fmt.Printf("- %s | Skor Tertinggi: %d | Total Main: %d\n", hasil[i].Username, hasil[i].SkorTertinggi, hasil[i].TotalMain)
-		}
-	case "2":
-		nama := bacaBaris(reader, "Masukkan username persis: ")
-		// T diterima by value, jadi pengurutan tidak mengubah urutan asli di main.
-		urutkanNamaSelection(&T, n)
-
-		idx := cariPemainBinary(T, n, nama)
-		if idx == -1 {
-			fmt.Println("Pemain tidak ditemukan.")
-			return
-		}
-		fmt.Printf("\nPemain ditemukan:\n- %s | Skor Tertinggi: %d | Total Main: %d\n", T[idx].Username, T[idx].SkorTertinggi, T[idx].TotalMain)
-	default:
-		fmt.Println("Pilihan metode tidak valid.")
-	}
-}
-
 func main() {
 	daftarSoal, nSoal, err := muatSoal(fileSoal)
 	if err != nil {
@@ -593,7 +440,7 @@ func main() {
 
 	for {
 		tampilkanMenu()
-		pilihan := bacaBaris(reader, "Pilih [1/2/3/4]: ")
+		pilihan := bacaBaris(reader, "Pilih [1/2/3]: ")
 
 		switch pilihan {
 		case "1":
@@ -604,12 +451,10 @@ func main() {
 		case "2":
 			tampilkanLeaderboard(daftarPemain, nPemain)
 		case "3":
-			menuCariPemain(daftarPemain, nPemain, reader)
-		case "4":
 			fmt.Println("Terima kasih sudah bermain! Sampai jumpa.")
 			return
 		default:
-			fmt.Println("Pilihan tidak valid! Silakan pilih 1, 2, 3, atau 4.")
+			fmt.Println("Pilihan tidak valid! Silakan pilih 1, 2, atau 3.")
 		}
 	}
 }

@@ -112,55 +112,6 @@ func TestUrutkanSkorInsertion(t *testing.T) {
 	}
 }
 
-func TestUrutkanNamaSelectionDanBinarySearch(t *testing.T) {
-	var daftar tabPemain
-	daftar[0] = Pemain{Username: "zaki", SkorTertinggi: 40}
-	daftar[1] = Pemain{Username: "andi", SkorTertinggi: 100}
-	daftar[2] = Pemain{Username: "budi", SkorTertinggi: 80}
-	daftar[3] = Pemain{Username: "anto", SkorTertinggi: 70}
-
-	urutkanNamaSelection(&daftar, 4)
-
-	urutan := [4]string{"andi", "anto", "budi", "zaki"}
-	for i := 0; i < 4; i++ {
-		if daftar[i].Username != urutan[i] {
-			t.Errorf("posisi %d harus %s, dapat %s", i, urutan[i], daftar[i].Username)
-		}
-	}
-
-	if idx := cariPemainBinary(daftar, 4, "andi"); idx != 0 {
-		t.Errorf("andi harus di indeks 0, dapat %d", idx)
-	}
-	if idx := cariPemainBinary(daftar, 4, "zaki"); idx != 3 {
-		t.Errorf("zaki harus di indeks 3, dapat %d", idx)
-	}
-	if idx := cariPemainBinary(daftar, 4, "tidakada"); idx != -1 {
-		t.Errorf("tidakada harus -1, dapat %d", idx)
-	}
-}
-
-func TestCariIndeksSkorEkstrim(t *testing.T) {
-	var kosong tabPemain
-	if idx := cariIndeksSkorMax(kosong, 0); idx != -1 {
-		t.Errorf("array kosong harus -1, dapat %d", idx)
-	}
-	if idx := cariIndeksSkorMin(kosong, 0); idx != -1 {
-		t.Errorf("array kosong harus -1, dapat %d", idx)
-	}
-
-	var daftar tabPemain
-	daftar[0] = Pemain{Username: "andi", SkorTertinggi: 80}
-	daftar[1] = Pemain{Username: "budi", SkorTertinggi: 130}
-	daftar[2] = Pemain{Username: "citra", SkorTertinggi: 40}
-
-	if idxMax := cariIndeksSkorMax(daftar, 3); idxMax != 1 {
-		t.Errorf("indeks skor max harus 1 (budi), dapat %d", idxMax)
-	}
-	if idxMin := cariIndeksSkorMin(daftar, 3); idxMin != 2 {
-		t.Errorf("indeks skor min harus 2 (citra), dapat %d", idxMin)
-	}
-}
-
 func TestSaringPemainAktif(t *testing.T) {
 	var daftar tabPemain
 	daftar[0] = Pemain{Username: "baru", SkorTertinggi: 0, TotalMain: 0}
@@ -173,23 +124,6 @@ func TestSaringPemainAktif(t *testing.T) {
 	}
 	if aktif[0].Username != "andi" || aktif[1].Username != "nol_tapi_main" {
 		t.Errorf("hasil penyaringan tidak sesuai: %+v", aktif[:nAktif])
-	}
-}
-
-func TestCariPemainLinear(t *testing.T) {
-	var daftar tabPemain
-	daftar[0] = Pemain{Username: "andi_01"}
-	daftar[1] = Pemain{Username: "budi"}
-	daftar[2] = Pemain{Username: "sandra"}
-
-	_, nHasil := cariPemainLinear(daftar, 3, "AND")
-	if nHasil != 2 {
-		t.Errorf("harus menemukan 2 pemain (andi_01 dan sandra), dapat %d", nHasil)
-	}
-
-	_, nKosong := cariPemainLinear(daftar, 3, "xyz")
-	if nKosong != 0 {
-		t.Errorf("harus 0 hasil, dapat %d", nKosong)
 	}
 }
 
