@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "teks": "Apa ibu kota negara Australia?",
+    "opsi": ["Sydney", "Canberra", "Melbourne", "Perth"],
+    "jawaban": "B",
+    "penjelasan": "Canberra adalah ibu kota Australia, bukan Sydney maupun Melbourne."
+  },
+  {
+    "id": 2,
+    "teks": "Planet manakah yang paling dekat dengan Matahari?",
+    "opsi": ["Venus", "Bumi", "Merkurius", "Mars"],
+    "jawaban": "C",
+    "penjelasan": "Merkurius adalah planet pertama dan terdekat dari Matahari di tata surya."
+  },
+  {
+    "id": 3,
+    "teks": "Berapakah hasil dari 12 x 15?",
+    "opsi": ["160", "170", "180", "190"],
+    "jawaban": "C",
+    "penjelasan": "12 x 15 = (12 x 10) + (12 x 5) = 120 + 60 = 180."
+  },
+  {
+    "id": 4,
+    "teks": "Siapakah proklamator kemerdekaan Indonesia bersama Soekarno?",
+    "opsi": ["Mohammad Hatta", "Sutan Sjahrir", "Tan Malaka", "Ki Hajar Dewantara"],
+    "jawaban": "A",
+    "penjelasan": "Teks Proklamasi 17 Agustus 1945 ditandatangani oleh Soekarno dan Mohammad Hatta."
+  },
+  {
+    "id": 5,
+    "teks": "Unsur kimia dengan lambang 'O' adalah...",
+    "opsi": ["Emas", "Oksigen", "Osmium", "Perak"],
+    "jawaban": "B",
+    "penjelasan": "Lambang O berasal dari nama unsur Oxygen (Oksigen)."
+  },
+  {
+    "id": 6,
+    "teks": "Bahasa pemrograman Go (Golang) pertama kali dikembangkan di perusahaan...",
+    "opsi": ["Microsoft", "Apple", "Google", "Meta"],
+    "jawaban": "C",
+    "penjelasan": "Go dirancang di Google oleh Robert Griesemer, Rob Pike, dan Ken Thompson."
+  },
+  {
+    "id": 7,
+    "teks": "Gunung tertinggi di dunia adalah...",
+    "opsi": ["Gunung Kilimanjaro", "Gunung Fuji", "Gunung Everest", "Gunung Jaya Wijaya"],
+    "jawaban": "C",
+    "penjelasan": "Gunung Everest di perbatasan Nepal dan Tibet memiliki ketinggian sekitar 8.848 meter."
+  },
+  {
+    "id": 8,
+    "teks": "Berapa jumlah provinsi di Indonesia pada saat proklamasi kemerdekaan tahun 1945?",
+    "opsi": ["8 provinsi", "12 provinsi", "27 provinsi", "34 provinsi"],
+    "jawaban": "A",
+    "penjelasan": "Pada sidang PPKI 19 Agustus 1945, Indonesia dibagi menjadi 8 provinsi awal."
+  },
+  {
+    "id": 9,
+    "teks": "Bilangan biner dari angka desimal 10 adalah...",
+    "opsi": ["1001", "1010", "1100", "1110"],
+    "jawaban": "B",
+    "penjelasan": "10 dalam desimal sama dengan 8 + 2, yaitu 1010 dalam sistem biner."
+  },
+  {
+    "id": 10,
+    "teks": "Hewan mamalia terbesar yang masih hidup di Bumi adalah...",
+    "opsi": ["Gajah Afrika", "Paus Biru", "Jerapah", "Hiu Paus"],
+    "jawaban": "B",
+    "penjelasan": "Paus Biru (Balaenoptera musculus) adalah mamalia laut sekaligus hewan terbesar di Bumi."
+  },
+  {
+    "id": 11,
+    "teks": "Organ tubuh manusia yang berfungsi memompa darah ke seluruh tubuh adalah...",
+    "opsi": ["Paru-paru", "Ginjal", "Hati", "Jantung"],
+    "jawaban": "D",
+    "penjelasan": "Jantung memompa darah melalui pembuluh darah ke paru-paru dan seluruh tubuh."
+  },
+  {
+    "id": 12,
+    "teks": "Sungai terpanjang di Indonesia adalah...",
+    "opsi": ["Sungai Musi", "Sungai Mahakam", "Sungai Kapuas", "Sungai Bengawan Solo"],
+    "jawaban": "C",
+    "penjelasan": "Sungai Kapuas di Kalimantan Barat memiliki panjang sekitar 1.143 km."
+  },
+  {
+    "id": 13,
+    "teks": "Dalam ilmu komputer, singkatan CPU adalah...",
+    "opsi": ["Central Process Unit", "Central Processing Unit", "Computer Personal Unit", "Core Processing Unit"],
+    "jawaban": "B",
+    "penjelasan": "CPU adalah singkatan dari Central Processing Unit, otak pemroses instruksi komputer."
+  },
+  {
+    "id": 14,
+    "teks": "Hari Pendidikan Nasional di Indonesia diperingati setiap tanggal...",
+    "opsi": ["2 Mei", "20 Mei", "17 Agustus", "10 November"],
+    "jawaban": "A",
+    "penjelasan": "2 Mei dipilih karena merupakan hari lahir tokoh pendidikan Ki Hajar Dewantara."
+  },
+  {
+    "id": 15,
+    "teks": "Berapakah sudut total dalam sebuah segitiga?",
+    "opsi": ["90 derajat", "180 derajat", "270 derajat", "360 derajat"],
+    "jawaban": "B",
+    "penjelasan": "Jumlah ketiga sudut dalam segitiga datar selalu 180 derajat."
+  },
+  {
+    "id": 16,
+    "teks": "Benua terluas di dunia adalah...",
+    "opsi": ["Afrika", "Amerika", "Asia", "Eropa"],
+    "jawaban": "C",
+    "penjelasan": "Asia adalah benua terluas dan berpenduduk terbanyak di dunia."
+  },
+  {
+    "id": 17,
+    "teks": "Alat musik tradisional angklung berasal dari daerah...",
+    "opsi": ["Jawa Tengah", "Jawa Barat", "Bali", "Sumatera Barat"],
+    "jawaban": "B",
+    "penjelasan": "Angklung adalah alat musik bambu tradisional masyarakat Sunda di Jawa Barat."
+  },
+  {
+    "id": 18,
+    "teks": "Gas yang paling banyak terdapat di atmosfer Bumi adalah...",
+    "opsi": ["Oksigen", "Karbon dioksida", "Nitrogen", "Hidrogen"],
+    "jawaban": "C",
+    "penjelasan": "Sekitar 78% atmosfer Bumi terdiri dari gas Nitrogen, sedangkan Oksigen sekitar 21%."
+  },
+  {
+    "id": 19,
+    "teks": "Di bahasa Go, kata kunci untuk membuat perulangan adalah...",
+    "opsi": ["while", "for", "loop", "repeat"],
+    "jawaban": "B",
+    "penjelasan": "Go hanya memiliki satu kata kunci perulangan, yaitu 'for'."
+  },
+  {
+    "id": 20,
+    "teks": "Ibu kota negara Jepang adalah...",
+    "opsi": ["Osaka", "Kyoto", "Tokyo", "Yokohama"],
+    "jawaban": "C",
+    "penjelasan": "Tokyo menjadi ibu kota Jepang sejak tahun 1868 menggantikan Kyoto."
+  },
+  {
+    "id": 21,
+    "teks": "Rumus kimia untuk air adalah...",
+    "opsi": ["CO2", "H2O", "NaCl", "O2"],
+    "jawaban": "B",
+    "penjelasan": "Air tersusun dari dua atom hidrogen dan satu atom oksigen (H2O)."
+  },
+  {
+    "id": 22,
+    "teks": "Siapakah penemu bola lampu pijar yang paling terkenal mempatenkannya?",
+    "opsi": ["Nikola Tesla", "Thomas Alva Edison", "Albert Einstein", "Alexander Graham Bell"],
+    "jawaban": "B",
+    "penjelasan": "Thomas Alva Edison mengembangkan dan mempatenkan lampu pijar komersial yang tahan lama."
+  },
+  {
+    "id": 23,
+    "teks": "Berapakah akar kuadrat dari 144?",
+    "opsi": ["11", "12", "13", "14"],
+    "jawaban": "B",
+    "penjelasan": "12 x 12 = 144, sehingga akar kuadrat dari 144 adalah 12."
+  },
+  {
+    "id": 24,
+    "teks": "Danau terbesar di Indonesia adalah...",
+    "opsi": ["Danau Singkarak", "Danau Poso", "Danau Toba", "Danau Sentani"],
+    "jawaban": "C",
+    "penjelasan": "Danau Toba di Sumatera Utara adalah danau vulkanik terbesar di Indonesia dan dunia."
+  },
+  {
+    "id": 25,
+    "teks": "Struktur data yang bekerja dengan prinsip LIFO (Last In, First Out) adalah...",
+    "opsi": ["Queue", "Stack", "Array", "Tree"],
+    "jawaban": "B",
+    "penjelasan": "Pada Stack (tumpukan), data yang terakhir masuk akan keluar pertama kali."
+  },
+  {
+    "id": 26,
+    "teks": "Satuan internasional (SI) untuk gaya adalah...",
+    "opsi": ["Joule", "Watt", "Newton", "Pascal"],
+    "jawaban": "C",
+    "penjelasan": "Gaya diukur dalam satuan Newton (N), dinamai dari Sir Isaac Newton."
+  },
+  {
+    "id": 27,
+    "teks": "Candi Borobudur terletak di provinsi...",
+    "opsi": ["DI Yogyakarta", "Jawa Tengah", "Jawa Timur", "Jawa Barat"],
+    "jawaban": "B",
+    "penjelasan": "Candi Borobudur berada di Kabupaten Magelang, Provinsi Jawa Tengah."
+  },
+  {
+    "id": 28,
+    "teks": "Berapakah bilangan prima terkecil?",
+    "opsi": ["0", "1", "2", "3"],
+    "jawaban": "C",
+    "penjelasan": "2 adalah bilangan prima terkecil dan satu-satunya bilangan prima yang genap."
+  },
+  {
+    "id": 29,
+    "teks": "Proses tumbuhan hijau membuat makanan dengan bantuan cahaya matahari disebut...",
+    "opsi": ["Respirasi", "Fotosintesis", "Transpirasi", "Fermentasi"],
+    "jawaban": "B",
+    "penjelasan": "Fotosintesis mengubah air dan karbon dioksida menjadi glukosa dan oksigen."
+  },
+  {
+    "id": 30,
+    "teks": "Protokol standar yang digunakan untuk mengirim halaman web di internet adalah...",
+    "opsi": ["FTP", "SMTP", "HTTP", "SSH"],
+    "jawaban": "C",
+    "penjelasan": "HTTP (Hypertext Transfer Protocol) digunakan untuk komunikasi antara browser dan server web."
+  },
+  {
+    "id": 31,
+    "teks": "Samudra terluas di dunia adalah...",
+    "opsi": ["Samudra Atlantik", "Samudra Hindia", "Samudra Pasifik", "Samudra Arktik"],
+    "jawaban": "C",
+    "penjelasan": "Samudra Pasifik mencakup hampir sepertiga dari seluruh permukaan Bumi."
+  },
+  {
+    "id": 32,
+    "teks": "Siapakah pencipta lagu kebangsaan 'Indonesia Raya'?",
+    "opsi": ["Ismail Marzuki", "Wage Rudolf Supratman", "Ibu Sud", "Husein Mutahar"],
+    "jawaban": "B",
+    "penjelasan": "W.R. Supratman menciptakan lagu Indonesia Raya yang pertama kali diperdengarkan pada Kongres Pemuda II tahun 1928."
+  },
+  {
+    "id": 33,
+    "teks": "Berapakah jumlah bit dalam 1 byte?",
+    "opsi": ["4 bit", "8 bit", "16 bit", "32 bit"],
+    "jawaban": "B",
+    "penjelasan": "Satu byte standar terdiri dari 8 bit."
+  },
+  {
+    "id": 34,
+    "teks": "Planet yang dijuluki sebagai 'Planet Merah' adalah...",
+    "opsi": ["Venus", "Mars", "Jupiter", "Saturnus"],
+    "jawaban": "B",
+    "penjelasan": "Mars tampak kemerahan karena permukaan tanahnya kaya akan oksida besi (karat)."
+  },
+  {
+    "id": 35,
+    "teks": "Alat untuk mengukur suhu disebut...",
+    "opsi": ["Barometer", "Higrometer", "Termometer", "Anemometer"],
+    "jawaban": "C",
+    "penjelasan": "Termometer mengukur suhu, sedangkan barometer mengukur tekanan udara."
+  },
+  {
+    "id": 36,
+    "teks": "Sumpah Pemuda diikrarkan pada tanggal...",
+    "opsi": ["28 Oktober 1928", "20 Mei 1908", "10 November 1945", "1 Juni 1945"],
+    "jawaban": "A",
+    "penjelasan": "Sumpah Pemuda dibacakan pada penutupan Kongres Pemuda II tanggal 28 Oktober 1928."
+  },
+  {
+    "id": 37,
+    "teks": "Dalam algoritma pencarian, syarat utama agar Binary Search dapat bekerja adalah...",
+    "opsi": ["Data berjumlah genap", "Data sudah terurut", "Data bertipe angka saja", "Data tidak boleh kosong lebih dari 10"],
+    "jawaban": "B",
+    "penjelasan": "Binary Search membagi dua ruang pencarian secara berulang, sehingga data wajib terurut terlebih dahulu."
+  },
+  {
+    "id": 38,
+    "teks": "Mata uang resmi negara Korea Selatan adalah...",
+    "opsi": ["Yen", "Yuan", "Won", "Baht"],
+    "jawaban": "C",
+    "penjelasan": "Won adalah mata uang Korea Selatan, sedangkan Yen milik Jepang dan Yuan milik Tiongkok."
+  },
+  {
+    "id": 39,
+    "teks": "Berapakah hasil dari 2 pangkat 5 (2^5)?",
+    "opsi": ["16", "25", "32", "64"],
+    "jawaban": "C",
+    "penjelasan": "2^5 = 2 x 2 x 2 x 2 x 2 = 32."
+  },
+  {
+    "id": 40,
+    "teks": "Komodo secara alami hanya dapat ditemukan di wilayah negara...",
+    "opsi": ["Malaysia", "Indonesia", "Filipina", "Papua Nugini"],
+    "jawaban": "B",
+    "penjelasan": "Komodo adalah satwa endemik Indonesia yang hidup di Pulau Komodo, Rinca, Flores, dan sekitarnya."
+  },
+  {
+    "id": 41,
+    "teks": "Kecepatan cahaya di ruang hampa kira-kira sebesar...",
+    "opsi": ["300.000 km/detik", "150.000 km/detik", "30.000 km/detik", "3.000 km/detik"],
+    "jawaban": "A",
+    "penjelasan": "Kecepatan cahaya di ruang hampa adalah sekitar 299.792 km/detik atau dibulatkan 300.000 km/detik."
+  },
+  {
+    "id": 42,
+    "teks": "Ekstensi file standar untuk kode sumber bahasa Go adalah...",
+    "opsi": [".gol", ".go", ".gl", ".g"],
+    "jawaban": "B",
+    "penjelasan": "Semua file kode sumber Go menggunakan ekstensi .go."
+  },
+  {
+    "id": 43,
+    "teks": "Selat yang memisahkan Pulau Jawa dan Pulau Sumatera adalah...",
+    "opsi": ["Selat Bali", "Selat Makassar", "Selat Sunda", "Selat Malaka"],
+    "jawaban": "C",
+    "penjelasan": "Selat Sunda menghubungkan Laut Jawa dan Samudra Hindia di antara Pulau Jawa dan Sumatera."
+  },
+  {
+    "id": 44,
+    "teks": "Vitamin yang banyak membantu penyerapan kalsium dan terbentuk saat kulit terkena sinar matahari pagi adalah...",
+    "opsi": ["Vitamin A", "Vitamin B12", "Vitamin C", "Vitamin D"],
+    "jawaban": "D",
+    "penjelasan": "Sinar UVB dari matahari memicu pembentukan Vitamin D di kulit manusia."
+  },
+  {
+    "id": 45,
+    "teks": "Berapakah keliling persegi yang memiliki panjang sisi 9 cm?",
+    "opsi": ["18 cm", "27 cm", "36 cm", "81 cm"],
+    "jawaban": "C",
+    "penjelasan": "Keliling persegi = 4 x sisi = 4 x 9 cm = 36 cm."
+  },
+  {
+    "id": 46,
+    "teks": "Siapakah penulis novel 'Laskar Pelangi'?",
+    "opsi": ["Tere Liye", "Andrea Hirata", "Pramoedya Ananta Toer", "Dee Lestari"],
+    "jawaban": "B",
+    "penjelasan": "Laskar Pelangi adalah novel terkenal karya Andrea Hirata yang terbit tahun 2005."
+  },
+  {
+    "id": 47,
+    "teks": "Bagian komputer yang menyimpan data sementara saat program sedang berjalan adalah...",
+    "opsi": ["RAM", "ROM", "Hard Disk", "Flashdisk"],
+    "jawaban": "A",
+    "penjelasan": "RAM (Random Access Memory) bersifat volatil dan menyimpan data program yang sedang aktif."
+  },
+  {
+    "id": 48,
+    "teks": "Negara manakah yang memiliki jumlah pulau terbanyak di dunia?",
+    "opsi": ["Indonesia", "Filipina", "Swedia", "Jepang"],
+    "jawaban": "C",
+    "penjelasan": "Swedia tercatat memiliki lebih dari 267.000 pulau, terbanyak di dunia."
+  },
+  {
+    "id": 49,
+    "teks": "Pada bahasa Go, tipe data untuk menampung nilai benar atau salah adalah...",
+    "opsi": ["int", "string", "bool", "float64"],
+    "jawaban": "C",
+    "penjelasan": "Tipe data boolean di Go ditulis 'bool' dengan nilai true atau false."
+  },
+  {
+    "id": 50,
+    "teks": "Semboyan negara Indonesia adalah...",
+    "opsi": ["Tut Wuri Handayani", "Bhinneka Tunggal Ika", "Pancasila Sakti", "Garuda Pancasila"],
+    "jawaban": "B",
+    "penjelasan": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu jua."
+  }
+]
