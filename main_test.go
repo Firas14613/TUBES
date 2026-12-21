@@ -161,6 +161,21 @@ func TestCariIndeksSkorEkstrim(t *testing.T) {
 	}
 }
 
+func TestSaringPemainAktif(t *testing.T) {
+	var daftar tabPemain
+	daftar[0] = Pemain{Username: "baru", SkorTertinggi: 0, TotalMain: 0}
+	daftar[1] = Pemain{Username: "andi", SkorTertinggi: 80, TotalMain: 1}
+	daftar[2] = Pemain{Username: "nol_tapi_main", SkorTertinggi: 0, TotalMain: 1}
+
+	aktif, nAktif := saringPemainAktif(daftar, 3)
+	if nAktif != 2 {
+		t.Fatalf("harus tersisa 2 pemain aktif, dapat %d", nAktif)
+	}
+	if aktif[0].Username != "andi" || aktif[1].Username != "nol_tapi_main" {
+		t.Errorf("hasil penyaringan tidak sesuai: %+v", aktif[:nAktif])
+	}
+}
+
 func TestCariPemainLinear(t *testing.T) {
 	var daftar tabPemain
 	daftar[0] = Pemain{Username: "andi_01"}

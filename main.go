@@ -380,6 +380,21 @@ func tampilkanHasil(benar, salah, skor, tertinggi int) {
 	fmt.Println("==============================")
 }
 
+// saringPemainAktif menyaring pemain agar yang skor tertinggi 0 dan total main 0 tidak ikut.
+func saringPemainAktif(T tabPemain, n int) (tabPemain, int) {
+	var hasil tabPemain
+	var i, nHasil int
+
+	for i = 0; i < n; i++ {
+		if !(T[i].SkorTertinggi == 0 && T[i].TotalMain == 0) {
+			hasil[nHasil] = T[i]
+			nHasil++
+		}
+	}
+
+	return hasil, nHasil
+}
+
 func tampilkanLeaderboard(T tabPemain, n int) {
 	var i int
 
@@ -388,24 +403,24 @@ func tampilkanLeaderboard(T tabPemain, n int) {
 	fmt.Println("         LEADERBOARD          ")
 	fmt.Println("==============================")
 
-	if n == 0 {
-		fmt.Println("Belum ada data pemain.")
+	aktif, nAktif := saringPemainAktif(T, n)
+	if nAktif == 0 {
+		fmt.Println("Belum ada data pemain yang sudah bermain.")
 		return
 	}
 
 	// Cari nilai ekstrim sebelum array diurutkan.
-	idxMax := cariIndeksSkorMax(T, n)
-	idxMin := cariIndeksSkorMin(T, n)
-	pemainMax := T[idxMax]
-	pemainMin := T[idxMin]
+	idxMax := cariIndeksSkorMax(aktif, nAktif)
+	idxMin := cariIndeksSkorMin(aktif, nAktif)
+	pemainMax := aktif[idxMax]
+	pemainMin := aktif[idxMin]
 
-	// T diterima by value, jadi aman diurutkan tanpa mengubah array asli di main.
-	urutkanSkorInsertion(&T, n)
+	urutkanSkorInsertion(&aktif, nAktif)
 
 	fmt.Printf("%-4s %-20s %-10s %-10s\n", "NO", "USERNAME", "SKOR MAX", "TOTAL MAIN")
 	fmt.Println("------------------------------------------------")
-	for i = 0; i < n; i++ {
-		fmt.Printf("%-4d %-20s %-10d %-10d\n", i+1, T[i].Username, T[i].SkorTertinggi, T[i].TotalMain)
+	for i = 0; i < nAktif; i++ {
+		fmt.Printf("%-4d %-20s %-10d %-10d\n", i+1, aktif[i].Username, aktif[i].SkorTertinggi, aktif[i].TotalMain)
 	}
 	fmt.Println("------------------------------------------------")
 	fmt.Printf("Skor Tertinggi : %s (%d)\n", pemainMax.Username, pemainMax.SkorTertinggi)
